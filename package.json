@@ -1,0 +1,13 @@
+{
+  "name": "monad-timing-test",
+  "type": "module",
+  "scripts": {
+    "generate": "bun run generate.ts",
+    "analyze": "bun run analyze.ts",
+    "generate-balance": "bun run generate-balance.ts",
+    "analyze-balance": "bun run analyze-balance.ts"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  }
+}
